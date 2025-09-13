@@ -1,0 +1,44 @@
+.child{
+    display: flex;
+    gap: 50px;
+    
+}
+.preant-child{
+    display: flex;
+    justify-content: center;
+    justify-content: space-between;
+    border: 2px solid aquamarine;
+    background-color: aquamarine;
+    border-radius: 10px;
+    width: 1470px;
+    margin: auto;
+}
+.banner{
+   width: 1475px;
+    margin-top: 40px;
+    margin: auto;
+    margin-top: 40px;
+}
+.sesion{
+    font-size: 25px;
+    text-align: center;
+}
+.card{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   gap: 20px;   
+}
+.card-section{
+    display: flex;
+    gap: 350px;
+}
+.shift{
+   font-size: 25px;
+    text-align: center;
+    margin-top: 300px; 
+    margin-top: -20px;
+}
+.section{
+    
+}

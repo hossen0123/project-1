@@ -1,0 +1,11 @@
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+AppData/
+*.bin
+.DS_Store
+.vscode/
+.idea/
+*.log
+dist/
+build/
